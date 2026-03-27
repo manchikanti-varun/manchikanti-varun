@@ -25,38 +25,23 @@
 </p>
 
 ## Featured GitHub Projects
-<p>
-  <a href="https://github.com/manchikanti-varun/Network-Packet-Sniffer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manchikanti-varun&repo=Network-Packet-Sniffer" />
-  </a>
-  <a href="https://github.com/manchikanti-varun/AI_BandWidth_Allocation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manchikanti-varun&repo=AI_BandWidth_Allocation" />
-  </a>
-</p>
-<p>
-  <a href="https://github.com/manchikanti-varun/quantum-auth-mobile">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manchikanti-varun&repo=quantum-auth-mobile" />
-  </a>
-  <a href="https://github.com/manchikanti-varun/quantum-auth-backend">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manchikanti-varun&repo=quantum-auth-backend" />
-  </a>
-</p>
-<p>
-  <a href="https://github.com/manchikanti-varun/kst-trading-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manchikanti-varun&repo=kst-trading-bot" />
-  </a>
-  <a href="https://github.com/manchikanti-varun/cafe">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manchikanti-varun&repo=cafe" />
-  </a>
-</p>
+- [Network-Packet-Sniffer](https://github.com/manchikanti-varun/Network-Packet-Sniffer) - Python and Scapy based network packet analysis tool
+- [AI_BandWidth_Allocation](https://github.com/manchikanti-varun/AI_BandWidth_Allocation) - AI-driven dynamic bandwidth allocation project
+- [quantum-auth-mobile](https://github.com/manchikanti-varun/quantum-auth-mobile) - Mobile app for quantum-safe authentication
+- [quantum-auth-backend](https://github.com/manchikanti-varun/quantum-auth-backend) - Backend APIs for secure authentication platform
+- [kst-trading-bot](https://github.com/manchikanti-varun/kst-trading-bot) - Trading signal bot using KST indicator strategy
+- [cafe](https://github.com/manchikanti-varun/cafe) - TypeScript-based web application project
+
+## More Projects
+- Explore all repositories here: [github.com/manchikanti-varun?tab=repositories](https://github.com/manchikanti-varun?tab=repositories)
 
 ## GitHub Stats
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manchikanti-varun&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manchikanti-varun&layout=compact" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manchikanti-varun&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manchikanti-varun&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages" />
 </p>
 <p>
-  <img height="170" src="https://streak-stats.demolab.com?user=manchikanti-varun" alt="GitHub streak" />
+  <img height="170" src="https://streak-stats.demolab.com?user=manchikanti-varun&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## Current Focus
