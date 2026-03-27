@@ -37,8 +37,9 @@
 
 ## GitHub Stats
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=manchikanti-varun&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manchikanti-varun&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages" />
+  <img src="https://img.shields.io/github/followers/manchikanti-varun?label=Followers&style=for-the-badge" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/manchikanti-varun?affiliations=OWNER&style=for-the-badge" alt="Stars" />
+  <img src="https://img.shields.io/github/repo-size/manchikanti-varun/manchikanti-varun?style=for-the-badge" alt="Profile repo size" />
 </p>
 <p>
   <img height="170" src="https://streak-stats.demolab.com?user=manchikanti-varun&theme=tokyonight&hide_border=true" alt="GitHub streak" />
